@@ -1,0 +1,11 @@
+export const PANCAKE_CONTRACTS = {
+  FACTORY: "0x6fec532983365f33dc70a0499f047f8f2178c671", // On BSC
+  SMART_ROUTER: "0x0e8cb61d7941306ae8a4a0b488447bbdd1c80b14", // Provided by U2U
+  QUOTER_V2: "0x961a7c7ac97942848a7be1f21326b819eb9b771a", // Provided by U2U
+  POSITION_MANAGER: "0x46A15B0b27311cedF172AB29E4f4766fbE7F4364", // On BSC
+  MASTERCHEF_V3: "0x556B9306565093C855AEA9AE92A594704c2Cd59e", // On BSC
+} as const;
+
+export const U2U_RPC_URLS = [
+  "https://rpc-mainnet.u2u.xyz",
+] as const;
